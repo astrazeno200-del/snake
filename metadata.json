@@ -1,0 +1,6 @@
+{
+  "name": "Cosmic Viper",
+  "description": "An interstellar rope-physics serpent arena featuring articulated bioluminescent dynamics, tactical AI hunters, vibrant synthwave audio, customizable species, and high-intensity slither combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

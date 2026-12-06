@@ -1,10 +1,10 @@
 SERPENTIA
 PRIVACY POLICY
 
-Effective date: [INSERT DATE]
+Effective date: 12/7/2026
 Website: https://serpentia.netlify.app/
-Contact: [INSERT A WORKING PRIVACY/CONTACT EMAIL]
-Operator: [INSERT YOUR LEGAL NAME OR BUSINESS NAME AND CONTACT ADDRESS, AS REQUIRED]
+Contact: chaprikitapri9@gmail.com
+Operator: Sulaiman Afshar
 
 PLEASE READ THIS POLICY
 This Privacy Policy explains how information may be handled when you visit or play SERPENTIA, a browser-based HTML5 game. It is based on the SERPENTIA HTML file supplied for review. The game build reviewed includes browser-based local saving, externally loaded Google Fonts, and a Google AdSense script. The policy distinguishes what the game code itself does from what third-party services may do.
@@ -15,10 +15,10 @@ Do not publish this document with the bracketed fields unfinished. Check that th
 
 SERPENTIA ("we", "us", or "our") is a browser-based game in which players control a worm, collect food and coins, unlock skins, complete missions and achievements, and compete against computer-controlled opponents.
 
-Operator/legal name: [INSERT LEGAL NAME OR BUSINESS NAME]
+Operator/legal name: Sulaiman Afshar
 Website: https://serpentia.netlify.app/
-Privacy contact: [INSERT WORKING EMAIL ADDRESS]
-Postal/contact address (if legally required): [INSERT BUSINESS OR CONTACT ADDRESS]
+Privacy contact: chaprikitapri9@gmail.com
+Postal/contact address (if legally required): N/A
 
 If SERPENTIA is operated by an individual rather than a registered company, identify the responsible operator accurately. Do not describe an unregistered project as a company.
 

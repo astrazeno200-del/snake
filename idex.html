@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="SERPENTIA Privacy Policy — information about local game data, browser storage, and third-party services.">
+  <title>SERPENTIA — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1117;
+      --panel: #111b24;
+      --panel-2: #15232d;
+      --text: #e8eef2;
+      --muted: #9cabb5;
+      --line: #263743;
+      --accent: #75d6b0;
+      --accent-soft: rgba(117,214,176,.12);
+      --link: #8bdcbd;
+      --shadow: 0 18px 55px rgba(0,0,0,.24);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 28px; }
+    body {
+      margin: 0; background: radial-gradient(ellipse at 12% 0%, #152a30 0, transparent 36%), var(--bg);
+      color: var(--text); font: 16px/1.75 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    a:hover { color: #b6f3d9; }
+    .shell { width: min(1120px, calc(100% - 36px)); margin: 0 auto; padding: 54px 0 70px; }
+    .hero {
+      position: relative; overflow: hidden; padding: clamp(28px, 6vw, 58px);
+      border: 1px solid #2b414b; border-radius: 24px; background: linear-gradient(135deg, rgba(24,48,55,.98), rgba(17,27,36,.98) 68%);
+      box-shadow: var(--shadow);
+    }
+    .hero:after {
+      content: ""; position: absolute; width: 260px; height: 260px; right: -90px; top: -120px;
+      border: 1px solid rgba(117,214,176,.2); border-radius: 50%; box-shadow: 0 0 0 28px rgba(117,214,176,.035), 0 0 0 58px rgba(117,214,176,.025);
+      pointer-events: none;
+    }
+    .eyebrow { color: var(--accent); font-size: 12px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
+    h1 { margin: 12px 0 10px; font-size: clamp(38px, 7vw, 66px); line-height: 1.04; letter-spacing: -.045em; }
+    .hero-sub { margin: 0; max-width: 650px; color: #c0cdd3; font-size: 17px; }
+    .meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    .meta span { border: 1px solid #38505a; border-radius: 999px; padding: 7px 13px; color: #d3e0e4; font-size: 13px; background: rgba(4,12,17,.2); }
+    .meta strong { color: var(--accent); font-weight: 700; }
+    .intro { margin: 22px 0 28px; padding: 22px 26px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); color: #c4d0d6; }
+    .intro p { margin: 0 0 10px; }
+    .intro p:last-child { margin-bottom: 0; }
+    .layout { display: grid; grid-template-columns: 275px minmax(0,1fr); gap: 24px; align-items: start; }
+    .toc { position: sticky; top: 20px; padding: 20px; border: 1px solid var(--line); border-radius: 18px; background: rgba(17,27,36,.92); box-shadow: var(--shadow); max-height: calc(100vh - 40px); overflow: auto; }
+    .toc h2 { margin: 0 0 14px; font-size: 13px; letter-spacing: .13em; text-transform: uppercase; color: var(--muted); }
+    .toc a { display: flex; gap: 11px; align-items: baseline; padding: 7px 0; color: #c8d4da; font-size: 13px; line-height: 1.4; text-decoration: none; border-bottom: 1px solid rgba(38,55,67,.55); }
+    .toc a:last-child { border: 0; }
+    .toc a:hover { color: var(--accent); }
+    .toc a span { min-width: 22px; color: var(--accent); font-size: 11px; font-weight: 800; }
+    .content { min-width: 0; }
+    .policy-section { margin: 0 0 16px; padding: clamp(22px, 4vw, 32px); border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(145deg, rgba(17,27,36,.98), rgba(15,24,32,.98)); }
+    .section-kicker { color: var(--accent); font-size: 10px; font-weight: 800; letter-spacing: .18em; }
+    h2 { margin: 5px 0 18px; font-size: clamp(20px, 3vw, 25px); line-height: 1.3; letter-spacing: -.02em; }
+    p { margin: 0 0 14px; color: #c2cdd3; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 4px 0 17px; padding-left: 22px; color: #c2cdd3; }
+    li { padding: 3px 0 3px 3px; }
+    li::marker { color: var(--accent); }
+    code { padding: 2px 6px; border: 1px solid #30444e; border-radius: 6px; background: #0b151b; color: #aee9d0; font-size: .88em; overflow-wrap: anywhere; }
+    .footer { margin-top: 24px; padding: 20px 4px 0; border-top: 1px solid var(--line); color: var(--muted); text-align: center; font-size: 13px; }
+    .top-link { display: inline-block; margin-top: 9px; color: var(--accent); text-decoration: none; }
+    @media (max-width: 820px) {
+      .shell { width: min(100% - 24px, 700px); padding-top: 20px; }
+      .layout { grid-template-columns: 1fr; }
+      .toc { position: static; max-height: none; }
+      .toc nav { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 16px; }
+    }
+    @media (max-width: 480px) {
+      .hero { border-radius: 18px; }
+      .toc nav { grid-template-columns: 1fr; }
+      .policy-section { border-radius: 14px; }
+      body { font-size: 15px; }
+    }
+    @media print {
+      :root { color-scheme: light; --bg: white; --panel: white; --text: #111; --muted: #555; --line: #ddd; }
+      body { background: white; color: #111; }
+      .shell { width: 100%; padding: 0; }
+      .hero, .intro, .policy-section, .toc { background: white; color: #111; box-shadow: none; border-color: #ddd; }
+      .layout { display: block; }
+      .toc { position: static; max-height: none; margin-bottom: 18px; }
+      .toc nav { columns: 2; display: block; }
+      p, ul, .hero-sub { color: #222; }
+      a { color: #111; }
+      .policy-section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body id="top">
+  <main class="shell">
+    <header class="hero">
+      <div class="eyebrow">SERPENTIA · Legal</div>
+      <h1>Privacy Policy</h1>
+      <p class="hero-sub">A clear overview of how SERPENTIA handles information when you visit or play the browser-based game.</p>
+      <div class="meta">
+        <span><strong>Effective date</strong> · 12/7/2026</span>
+        <span><strong>Website</strong> · <a href="https://serpentia.netlify.app/">serpentia.netlify.app</a></span>
+        <span><strong>Contact</strong> · <a href="mailto:chaprikitapri9@gmail.com">chaprikitapri9@gmail.com</a></span>
+      </div>
+    </header>
+    <div class="intro">
+      <p>Effective date: 12/7/2026</p><p>Website: <a href=<code>https://serpentia.netlify.app/</code> target=<code>_blank</code> rel=<code>noopener noreferrer</code>>https://serpentia.netlify.app/</a></p><p>Contact: chaprikitapri9@gmail.com</p><p>Operator: Sulaiman Afshar</p><p>PLEASE READ THIS POLICY</p><p>Do not publish this document with the bracketed fields unfinished. Check that the live website and every third-party service still match this description before publishing. This document is a practical draft, not legal advice.</p>
+    </div>
+    <div class="layout">
+      <aside class="toc" aria-label="Table of contents">
+        <h2>On this page</h2>
+        <nav><a href="#section-1"><span>01</span>Who Operates Serpentia</a>
+<a href="#section-2"><span>02</span>Scope Of This Policy</a>
+<a href="#section-3"><span>03</span>Information The Game Stores On Your Device</a>
+<a href="#section-4"><span>04</span>How Local Saving Works</a>
+<a href="#section-5"><span>05</span>Information The Game Code May Read Locally</a>
+<a href="#section-6"><span>06</span>Information You Choose To Provide</a>
+<a href="#section-7"><span>07</span>Gameplay, Scores, And Leaderboard</a>
+<a href="#section-8"><span>08</span>Third-Party Services: Google Fonts</a>
+<a href="#section-9"><span>09</span>Cookies And Similar Technologies</a>
+<a href="#section-9"><span>09</span>Analytics And Tracking</a>
+<a href="#section-9"><span>09</span>Why Information Is Used</a>
+<a href="#section-9"><span>09</span>Legal Bases And Consent</a>
+<a href="#section-9"><span>09</span>International Data Processing</a>
+<a href="#section-9"><span>09</span>Data Retention</a>
+<a href="#section-9"><span>09</span>Data Security</a>
+<a href="#section-9"><span>09</span>Children&#x27;S Privacy</a>
+<a href="#section-9"><span>09</span>Your Privacy Rights</a>
+<a href="#section-9"><span>09</span>Third-Party Links</a>
+<a href="#section-9"><span>09</span>Do Not Track And Global Privacy Control</a>
+<a href="#section-9"><span>09</span>Changes To This Policy</a>
+<a href="#section-9"><span>09</span>Contact</a>
+<a href="#section-9"><span>09</span>Important Service-Accuracy Note</a></nav>
+      </aside>
+      <article class="content">
+        <section class="policy-section" id="section-1"><div class="section-kicker">SECTION 01</div><h2>Who Operates Serpentia</h2><p>SERPENTIA (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) is a browser-based game in which players control a worm, collect food and coins, unlock skins, complete missions and achievements, and compete against computer-controlled opponents.</p><p>Operator/legal name: Sulaiman Afshar</p><p>Website: <a href=<code>https://serpentia.netlify.app/</code> target=<code>_blank</code> rel=<code>noopener noreferrer</code>>https://serpentia.netlify.app/</a></p><p>Privacy contact: chaprikitapri9@gmail.com</p><p>Postal/contact address (if legally required): N/A</p><p>If SERPENTIA is operated by an individual rather than a registered company, identify the responsible operator accurately. Do not describe an unregistered project as a company.</p></section><section class="policy-section" id="section-2"><div class="section-kicker">SECTION 02</div><h2>Scope Of This Policy</h2><p>This Policy applies to information handled through:</p><ul><li>The SERPENTIA game page and its browser-based game.</li><li>The game&#x27;s locally stored progress and preferences.</li><li>Third-party services loaded by the game page, including Google Fonts.</li><li>Privacy-related requests sent to the contact address listed above.</li></ul></section><section class="policy-section" id="section-3"><div class="section-kicker">SECTION 03</div><h2>Information The Game Stores On Your Device</h2><p>The reviewed game uses browser localStorage to save progress on the device and browser where you play. The main save key in the reviewed build is &quot;serpentia_save_v1&quot;.</p><p>Depending on your gameplay, the local save may contain:</p><ul><li>Your current level and experience progress.</li><li>Virtual coin balance and game progression.</li><li>Best score, best length, completed runs, and other game statistics.</li><li>Food collected, opponents defeated, time survived, and related statistics.</li><li>Unlocked achievements and whether achievements have been completed.</li><li>Owned or selected worm skins and trails.</li><li>Selected game mode and progression flags.</li><li>Game settings, including graphics quality, control preference, music and sound levels, sound toggles, sensitivity, frame-rate display, vibration preference, and reduced-motion preference.</li><li>Whether the tutorial has been completed or seen.</li></ul><p>The reviewed build also uses a separate localStorage key, &quot;serpentia_breakprefs_v1&quot;, for the optional break reminder. It stores whether the reminder is enabled and the selected reminder interval in minutes.</p><p>This information is stored in your browser&#x27;s local storage, not in a SERPENTIA player account or a game server, in the reviewed build. The game does not require you to create an account to play. Local saves are generally specific to the browser profile and device. They may be lost if you clear website data, use private browsing, reset your browser, change devices, or if your browser removes stored data.</p></section><section class="policy-section" id="section-4"><div class="section-kicker">SECTION 04</div><h2>How Local Saving Works</h2><p>The game reads its save data from localStorage when it starts and writes updated progress after game changes. Saving is performed by the browser on your device. The reviewed code does not contain a game-save upload endpoint.</p><p>You can usually remove locally saved game data by using your browser&#x27;s site-data or storage settings and deleting the data associated with the SERPENTIA website. The game also includes an in-game reset option for the main game save. The separate break-reminder preference may need to be cleared separately through browser site-data settings.</p><p>Deleting local data may permanently remove your level, coins, unlocked skins, achievements, settings, and other saved progress. We cannot restore local progress that has been deleted if no backup exists.</p></section><section class="policy-section" id="section-5"><div class="section-kicker">SECTION 05</div><h2>Information The Game Code May Read Locally</h2><p>The reviewed code reads certain browser/device capabilities to adapt the game experience. These include:</p><ul><li>Whether the browser reports that it is online or offline.</li><li>Hardware concurrency information (the browser-reported number of logical processor cores).</li><li>Device memory information where the browser supports it.</li><li>Whether the device appears to support touch or a coarse pointer.</li><li>Whether vibration support is available.</li><li>Reduced-motion preference through the browser&#x27;s media preference support.</li></ul><p>These values are used for local game behavior, such as selecting graphics quality, displaying an offline indicator, adapting controls, offering vibration where supported, and respecting reduced-motion preferences. The reviewed game code does not show these values being sent to a SERPENTIA-operated analytics or game server.</p><p>Your browser and operating system may independently expose information to websites or third-party resources as part of ordinary web communication. See the Third-Party Services section below.</p></section><section class="policy-section" id="section-6"><div class="section-kicker">SECTION 06</div><h2>Information You Choose To Provide</h2><p>The reviewed game build does not present a player registration form and does not ask players to submit a name, email address, phone number, postal address, password, profile photo, or payment details to play.</p><p>If you contact the operator by email or another contact method, the operator will receive the information you choose to include in that message, such as your email address, message content, and any attachments. That information will be used to respond to your request, handle support, and maintain appropriate records.</p><p>Please do not send passwords, payment-card details, government identification numbers, or other sensitive information in a general support message.</p></section><section class="policy-section" id="section-7"><div class="section-kicker">SECTION 07</div><h2>Gameplay, Scores, And Leaderboard</h2><p>SERPENTIA displays gameplay scores, rankings, and opponent names within the game. In the reviewed build, the opponents and leaderboard entries are generated and handled by the game itself; the leaderboard is a local in-game display, not evidence of a global online leaderboard.</p><p>The reviewed build does not show a player account system, online multiplayer service, public player profile, chat system, or a server that receives gameplay scores. Game statistics are saved locally as described above.</p><p>If a future version adds online accounts, cloud saves, global leaderboards, multiplayer, chat, social features, or user-generated content, this Policy must be updated before those features are launched.</p></section><section class="policy-section" id="section-8"><div class="section-kicker">SECTION 08</div><h2>Third-Party Services: Google Fonts</h2><p>The reviewed HTML loads fonts from Google Fonts, including resources from fonts.googleapis.com and fonts.gstatic.com. When your browser requests these resources, Google may receive technical information necessary to deliver them, such as your IP address, browser and device information, request details, and related network data.</p><p>Google processes information under its own terms and privacy documentation. SERPENTIA does not control Google&#x27;s independent processing. For more information, review Google&#x27;s privacy information:</p><p><a href=<code>https://policies.google.com/privacy</code> target=<code>_blank</code> rel=<code>noopener noreferrer</code>>https://policies.google.com/privacy</a></p><p>If the fonts are blocked or unavailable, the page may use fallback fonts. The core game is designed to run locally, but external font loading requires a network connection to retrieve those font files.</p></section><section class="policy-section" id="section-9"><div class="section-kicker">SECTION 09</div><h2>Cookies And Similar Technologies</h2><p>The reviewed game code does not directly read or write document.cookie and does not implement its own first-party cookie banner or cookie preference manager. Its game progress and break-reminder preferences are stored in localStorage instead.</p><p>You can manage or delete cookies and site storage through your browser settings. Blocking cookies or third-party resources may affect font loading or other website functionality. Browser controls differ by browser and device.</p></section><section class="policy-section" id="section-9"><div class="section-kicker">SECTION 09</div><h2>Analytics And Tracking</h2><p>No dedicated analytics SDK, analytics account identifier, event-tracking integration, or custom analytics endpoint was identified in the reviewed HTML. The reviewed game code does not contain calls to fetch(), XMLHttpRequest, WebSocket, EventSource, or sendBeacon.</p><p>This statement is limited to the supplied build. Hosting platforms, browser services, security systems, or future website changes may process technical access information independently.</p><p>If analytics tools are added later, this section must be updated to name the provider, describe the information collected, explain the purpose, and provide relevant opt-out or preference controls where required.</p></section><section class="policy-section" id="section-9"><div class="section-kicker">SECTION 09</div><h2>Why Information Is Used</h2><p>Information handled by SERPENTIA or its service providers may be used for the following purposes:</p><ul><li>To run the game and provide its features.</li><li>To save progress and preferences in your browser.</li><li>To adapt controls and performance to your device.</li><li>To remember your break-reminder preference.</li><li>To respond to messages that you send to the operator.</li><li>To load the fonts used by the page.</li><li>To maintain website security, prevent abuse, and troubleshoot technical problems where such processing is performed by the hosting provider or relevant service provider.</li></ul></section><section class="policy-section" id="section-9"><div class="section-kicker">SECTION 09</div><h2>Legal Bases And Consent</h2><p>The legal basis for processing depends on the applicable privacy law and the circumstances. Where required, the operator will obtain consent before using non-essential technologies. Other processing may be necessary to provide the game, respond to a request, comply with legal obligations, or pursue legitimate interests where permitted by law.</p><p>A simple statement in the game footer that playing means a visitor consents to the Privacy Policy is not, by itself, a substitute for a valid consent mechanism where the law requires one. Consent must be presented and collected in the manner required by the applicable rules.</p></section><section class="policy-section" id="section-9"><div class="section-kicker">SECTION 09</div><h2>International Data Processing</h2><p>SERPENTIA is a browser-based website and uses third-party resources that may be operated from or process information in countries other than the country where a visitor lives. For example, Google Fonts may process technical request information under Google&#x27;s policies and applicable safeguards.</p><p>The operator should identify the hosting provider and review its data-processing and international-transfer terms before publishing this Policy. Do not promise that information always remains in a particular country unless that has been verified.</p></section><section class="policy-section" id="section-9"><div class="section-kicker">SECTION 09</div><h2>Data Retention</h2><p>Game save data remains in your browser&#x27;s local storage until it is overwritten, reset, or deleted by you or your browser. The break-reminder preference remains until it is changed or deleted from browser storage.</p><p>Messages sent to the operator may be retained for as long as reasonably necessary to respond, provide support, maintain records, resolve disputes, and comply with legal obligations.</p><p>Google and other third-party providers determine retention periods for information they process under their own policies and settings. The operator does not control those independent retention periods.</p><p>The reviewed game does not contain a central SERPENTIA player database from which the operator can delete a player&#x27;s local browser save remotely.</p></section><section class="policy-section" id="section-9"><div class="section-kicker">SECTION 09</div><h2>Data Security</h2><p>The game uses browser localStorage for local progress. The operator does not receive the local save through the game code reviewed. You should still use an up-to-date browser and device, protect access to your device, and avoid using shared devices for information you do not want other users of that device to see.</p><p>The operator takes reasonable steps appropriate to the website and its actual infrastructure to protect information received directly, such as support messages. No website, browser, network, or storage method can be guaranteed to be completely secure.</p><p>Third-party services are responsible for the security of the systems they operate, subject to their own legal obligations and policies.</p></section><section class="policy-section" id="section-9"><div class="section-kicker">SECTION 09</div><h2>Children&#x27;S Privacy</h2><p>SERPENTIA is not designed to knowingly collect personal information directly from children. The reviewed game footer states that the game is not recommended for children under 13. The game does not require account registration or ask players to submit personal details to play.</p><p>If you are a parent or legal guardian and believe a child has sent personal information to the operator, contact chaprikitapri9@gmail.com. The operator will review the request and take appropriate action where required by applicable law.</p></section><section class="policy-section" id="section-9"><div class="section-kicker">SECTION 09</div><h2>Your Privacy Rights</h2><p>Depending on where you live, you may have rights under applicable law. These may include:</p><ul><li>Asking whether the operator holds personal information about you.</li><li>Requesting access to personal information the operator holds.</li><li>Requesting correction of inaccurate information.</li><li>Requesting deletion of personal information, subject to lawful exceptions.</li><li>Objecting to or requesting restriction of certain processing.</li><li>Withdrawing consent where processing is based on consent.</li><li>Requesting a copy of certain information in a portable format.</li><li>Filing a complaint with a relevant privacy or data-protection authority.</li></ul><p>To make a request, contact chaprikitapri9@gmail.com and describe the request. The operator may need to verify that the request is genuine before acting.</p><p>Because the reviewed game stores progress locally, the operator generally cannot identify or retrieve a particular browser save. You can delete that save through your browser&#x27;s site-data controls or the game&#x27;s reset feature. Deleting the save is different from requesting deletion of information held by Google or another third party; those requests must be directed to the relevant provider.</p></section><section class="policy-section" id="section-9"><div class="section-kicker">SECTION 09</div><h2>Third-Party Links</h2><p>The website may link to About, Privacy, Terms, Contact, or other pages. Selecting an external link takes you away from SERPENTIA. The destination website may collect information under its own privacy policy. Review that policy before providing information or interacting with the destination.</p></section><section class="policy-section" id="section-9"><div class="section-kicker">SECTION 09</div><h2>Do Not Track And Global Privacy Control</h2><p>Browsers may provide privacy signals or tracking preferences. The reviewed game does not contain a custom system that interprets every browser privacy signal. Third-party providers may support their own controls. Where applicable law requires the operator to recognize a particular signal, the operator must configure the website to comply.</p></section><section class="policy-section" id="section-9"><div class="section-kicker">SECTION 09</div><h2>Changes To This Policy</h2><p><a href=<code>https://serpentia.netlify.app/privacy.html</code> target=<code>_blank</code> rel=<code>noopener noreferrer</code>>https://serpentia.netlify.app/privacy.html</a></p><p>The &quot;Effective date&quot; at the top should be changed whenever a revised version is published. If a change materially affects how information is handled, the operator should provide any notice required by applicable law.</p></section><section class="policy-section" id="section-9"><div class="section-kicker">SECTION 09</div><h2>Contact</h2><p>For questions, privacy requests, or concerns about this Policy, contact:</p><p>SERPENTIA Privacy Contact</p><p>Operator: Sulaiman Afshar</p><p>Email: chaprikitapri9@gmail.com</p><p>Address: N/A</p><p>Please include &quot;SERPENTIA Privacy Request&quot; in the subject line. Do not include passwords or payment information.</p></section><section class="policy-section" id="section-9"><div class="section-kicker">SECTION 09</div><h2>Important Service-Accuracy Note</h2><p>This Policy describes the supplied SERPENTIA HTML build reviewed for this draft. In that build:</p><ul><li>The main game save uses localStorage key &quot;serpentia_save_v1&quot;.</li><li>The optional break reminder uses localStorage key &quot;serpentia_breakprefs_v1&quot;.</li><li>Google Fonts are requested from Google Fonts domains.</li><li>The game code reads selected browser/device capabilities for local behavior.</li><li>No game account registration, custom chat, online multiplayer server, cloud-save endpoint, or global online leaderboard was identified in the supplied file.</li><li>No direct game-code use of fetch(), XMLHttpRequest, WebSocket, EventSource, sendBeacon, document.cookie, sessionStorage, or IndexedDB was identified in the supplied file.</li></ul><p>These findings do not prove that the hosting provider, Google, the visitor&#x27;s browser, or any future integration collects no information. The operator must re-check the live site, hosting configuration, and any scripts or services added after this review.</p><p>END OF PRIVACY POLICY</p></section>
+      </article>
+    </div>
+    <footer class="footer">
+      <div>© 2026 SERPENTIA. All rights reserved.</div>
+      <a class="top-link" href="#top">Back to top ↑</a>
+    </footer>
+  </main>
+</body>
+</html>
